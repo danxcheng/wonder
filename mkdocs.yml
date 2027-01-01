@@ -1,0 +1,69 @@
+site_name: Wonder
+site_description: Wonder — 让普通玩家和 AI 共同创造、运行和扩展游戏内容的平台
+theme:
+  name: material
+  language: zh
+  palette:
+    - scheme: default
+      primary: indigo
+      toggle:
+        icon: material/brightness-7
+        name: 切换到深色
+    - scheme: slate
+      primary: indigo
+      toggle:
+        icon: material/brightness-4
+        name: 切换到浅色
+  features:
+    - navigation.sections
+    - navigation.expand
+    - navigation.top
+    - content.code.copy
+    - search.suggest
+markdown_extensions:
+  - admonition
+  - attr_list
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+nav:
+  - 首页: index.md
+  - 方向:
+      - 第一阶段方向设计介绍: 01-方向/第一阶段方向设计介绍.md
+      - 第一阶段细节确认: 01-方向/第一阶段细节确认.md
+      - 第二轮设计决策: 01-方向/第二轮设计决策.md
+      - 方向设计介绍（早期讨论版）: 01-方向/方向设计介绍（早期讨论版）.md
+  - 架构:
+      - 总体技术架构与能力规范 v0.2: 02-架构/总体技术架构与能力规范-v0.2.md
+      - 权威边界与状态管理矩阵: 02-架构/权威边界与状态管理矩阵.md
+      - Engine Provider 与系统接口草案: 02-架构/Engine Provider与系统接口草案.md
+      - Pack 规范草案: 02-架构/Pack规范草案.md
+      - 架构决策记录: 02-架构/架构决策记录.md
+      - v0.2 自审报告: 02-架构/v0.2自审报告.md
+      - 总体技术架构与能力规范 v0.1: 02-架构/总体技术架构与能力规范-v0.1.md
+      - v0.1 架构审查: 02-架构/v0.1架构审查.md
+  - 调研:
+      - 第一轮调研总览: 03-调研/第一轮调研总览.md
+      - 调研 01 动态加载与引擎扩展: 03-调研/调研01-动态加载与引擎扩展.md
+      - 调研 02 Agent 与开发能力: 03-调研/调研02-Agent与开发能力.md
+      - 调研 03 视觉交互与创作工具: 03-调研/调研03-视觉交互与创作工具.md
+      - 调研 04 资源生命周期与多人安全: 03-调研/调研04-资源生命周期与多人安全.md
+      - 内容系统与迁移架构调研: 03-调研/内容系统与迁移架构调研.md
+      - 多人运行与同步架构调研: 03-调研/多人运行与同步架构调研.md
+      - 统一技术架构候选方案: 03-调研/统一技术架构候选方案.md
+      - 架构路线对比表: 03-调研/架构路线对比表.md
+      - 技术风险与待验证事项: 03-调研/技术风险与待验证事项.md
+      - 最小验证原型 Spike 清单: 03-调研/最小验证原型Spike清单.md
+  - 记录:
+      - Creation—Runtime—WorldStore 生命周期模型: 04-记录/Creation-Runtime-WorldStore生命周期模型.md
+      - 反向架构验证-机械生命体: 04-记录/反向架构验证-机械生命体.md
+      - 分布式创作与多语言架构整合审查: 04-记录/分布式创作与多语言架构整合审查.md
+      - 第二轮调研汇总: 04-记录/第二轮调研汇总.md
+      - v0.2 完整包合并版: 04-记录/v0.2完整包合并版.md
+      - 早期设计总览（历史）: 04-记录/早期设计总览（历史）.md
+      - 早期已确认内容（历史）: 04-记录/早期已确认内容（历史）.md
